@@ -89,11 +89,11 @@ img{display:block;max-width:100%}
 /* ---------- 인증마크 (사전승낙 · 대리점 인증서) ---------- */
 .cbar{background:#FFFFFF;border-bottom:1px solid var(--hair)}
 .cbar .in{max-width:640px;margin:0 auto;padding:8px 16px;display:flex;align-items:stretch;justify-content:center;gap:8px}
-.cbar a{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
-.cbar .mk{flex:0 0 19px;width:19px;height:19px;color:var(--pri)}
+.cbar a{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 9px}
+.cbar img.mk{flex:0 0 32px;width:32px;height:32px;border-radius:6px}
 .cbar .tx{min-width:0;flex:1 1 auto;line-height:1.28}
 .cbar b{display:block;font-size:12px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cbar em{display:block;font-style:normal;font-size:10px;font-weight:500;color:var(--muted-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbar em{display:block;font-style:normal;font-size:9.5px;font-weight:500;color:var(--muted-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cbar .ar{flex:0 0 auto;font-size:10.5px;font-weight:600;color:#9AA6B2}
 
 /* ---------- header ---------- */
@@ -557,9 +557,14 @@ section[id]{scroll-margin-top:64px}
 <!-- ================= 인증마크 : 사전승낙(판매점) · 인증서(대리점) ================= -->
 <div class="cbar" aria-label="사전승낙서 · 대리점 인증서 게시">
   <div class="in">
-    <a href="http://www.ictmarket.or.kr/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000180161&amp;YN=1" target="_blank" rel="noopener" title="사전승낙서 확인 - 통신시장 유통질서 건전화(ICT마켓)">
-      <span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7.5-3.7 7.5-9.3V5.4L12 2.5 4.5 5.4v6.8c0 5.6 7.5 9.3 7.5 9.3z"/><path d="m8.6 11.7 2.3 2.3 4.5-4.5"/></svg></span>
-      <span class="tx"><b>사전승낙 판매점</b><em>수원선불폰앤텔레콤 · ICT마켓 조회</em></span>
+    <a href="https://ictmarket.or.kr:8443/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000180161" target="_blank" rel="noopener" title="사전승낙서 확인 - 통신시장 유통질서 건전화(ICT마켓)">
+      <img class="mk" src="license/ict-mark-precon.png" width="32" height="32" alt="온라인 사전승낙 인증마크(알뜰폰판매점)">
+      <span class="tx"><b>사전승낙 판매점</b><em>수원선불폰앤텔레콤</em></span>
+      <span class="ar" aria-hidden="true">↗</span>
+    </a>
+    <a href="https://ictmarket.or.kr:8443/agent/pop_AgentCertIcon.do?AGENT_REQ_ID=AGT0000211231&amp;AGENT_CD=VUN6454" target="_blank" rel="noopener" title="대리점 인증서 확인 - 통신시장 유통질서 건전화(ICT마켓)">
+      <img class="mk" src="license/ict-mark-agent.png" width="32" height="32" alt="인증대리점 마크">
+      <span class="tx"><b>대리점 인증서</b><em>ICT마켓 등록 대리점</em></span>
       <span class="ar" aria-hidden="true">↗</span>
     </a>
   </div>
@@ -920,8 +925,9 @@ section[id]{scroll-margin-top:64px}
         <div class="row"><dt>대표자</dt><dd>나경자</dd></div>
         <div class="row"><dt>사업자등록번호</dt><dd><b>879-04-01344</b></dd></div>
         <div class="row"><dt>사업장 주소</dt><dd>경기도 수원시 영통구 반달로7번길 30 5층 530호 (르네상스시티프라자)</dd></div>
+        <div class="row"><dt>사업장 연락처</dt><dd>031-202-2070</dd></div>
         <div class="row"><dt>연락처</dt><dd><b>010-2954-1685</b></dd></div>
-        <div class="row"><dt>대리점 코드</dt><dd>ps1038672</dd></div>
+        <div class="row"><dt>대리점 코드</dt><dd>VUN6454 · ps1038672</dd></div>
         <div class="row"><dt>이메일</dt><dd>nrc2900@hanmail.net</dd></div>
       </dl>
     </div>
@@ -965,8 +971,9 @@ section[id]{scroll-margin-top:64px}
       <div class="row"><dt>대표자</dt><dd>나경자</dd></div>
       <div class="row"><dt>사업자등록번호</dt><dd>879-04-01344</dd></div>
       <div class="row"><dt>사업장 주소</dt><dd>경기도 수원시 영통구 반달로7번길 30 5층 530호 (르네상스시티프라자)</dd></div>
+      <div class="row"><dt>사업장 연락처</dt><dd>031-202-2070</dd></div>
       <div class="row"><dt>연락처</dt><dd>010-2954-1685</dd></div>
-      <div class="row"><dt>대리점 코드</dt><dd>ps1038672</dd></div>
+      <div class="row"><dt>대리점 코드</dt><dd>VUN6454 · ps1038672</dd></div>
       <div class="row"><dt>이메일</dt><dd>nrc2900@hanmail.net</dd></div>
     </dl>
     <a class="nk" href="license/" aria-label="사전승낙서 전용 페이지로 이동">
@@ -977,7 +984,8 @@ section[id]{scroll-margin-top:64px}
       위 사전승낙서는 한국정보통신진흥협회에서 2023년 12월 05일에 발급한 알뜰폰 판매점 사전승낙서입니다.<br>
       선불 상품은 KT · LG U+ · SKT의 통신망을 이용하는 알뜰폰 상품입니다.
     </p>
-    <a class="btn btn-ghost" style="margin-bottom:8px" href="http://www.ictmarket.or.kr/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000180161&amp;YN=1" target="_blank" rel="noopener">ICT마켓에서 사전승낙서 확인 ↗</a>
+    <a class="btn btn-ghost" style="margin-bottom:8px" href="https://ictmarket.or.kr:8443/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000180161" target="_blank" rel="noopener">ICT마켓에서 사전승낙서 확인 ↗</a>
+    <a class="btn btn-ghost" style="margin-bottom:8px" href="https://ictmarket.or.kr:8443/agent/pop_AgentCertIcon.do?AGENT_REQ_ID=AGT0000211231&amp;AGENT_CD=VUN6454" target="_blank" rel="noopener">ICT마켓에서 대리점 인증서 확인 ↗</a>
     <a class="btn btn-ghost" style="margin-bottom:8px" href="license/">사업자 정보 · 사전승낙서 페이지 ↗</a>
     <button type="button" class="close" data-close="nakseo">닫기</button>
   </div>
