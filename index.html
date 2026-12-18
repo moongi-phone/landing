@@ -545,6 +545,50 @@ section[id]{scroll-margin-top:64px}
 @media (max-width:359px){
   .cta-row .btn{font-size:12.5px}
 }
+
+/* ---------- English quick button · info modal ---------- */
+.hd-right{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.en-btn{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:3px;
+  background:#FFFFFF;color:var(--pri-deep);border:1px solid var(--accent-line);
+  font-size:11px;font-weight:600;line-height:1.2;letter-spacing:0;
+  padding:7px 10px;border-radius:999px;white-space:nowrap;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:background .12s ease,transform .12s ease;
+}
+.en-btn:hover{background:var(--accent-pale)}
+.en-btn:active{transform:translateY(1px)}
+.en-btn:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.en-mod{padding-top:18px}
+.en-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 2px}
+.en-head h3{margin:0;padding:0;font-size:17px;line-height:1.35;font-weight:700;color:var(--ink);letter-spacing:-0.005em;word-break:normal;overflow-wrap:break-word}
+.en-close{
+  flex:0 0 32px;width:32px;height:32px;margin:-2px -4px 0 0;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#F1F5F9;border:0;border-radius:50%;color:#64748B;
+  font-size:18px;line-height:1;font-weight:500;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.en-close:hover{background:#E2E8F0;color:#334155}
+.en-close:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.en-mod .mp{margin:0 0 13px;padding-right:36px;font-size:12px;line-height:1.5;letter-spacing:0;color:var(--muted-2)}
+.en-info{list-style:none;margin:0 0 14px;padding:12px 13px;background:var(--band);border:1px solid var(--line);border-radius:14px}
+.en-info li{position:relative;margin:0;padding:0 0 0 13px;font-size:12.5px;line-height:1.62;font-weight:400;color:var(--ink-2);letter-spacing:0;word-break:normal;overflow-wrap:break-word}
+.en-info li+li{margin-top:8px}
+.en-info li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--pri)}
+.en-info b{color:var(--ink);font-weight:700}
+.en-acts{display:grid;gap:8px}
+.en-acts .btn{width:100%;padding:13px 10px;border-radius:14px;font-size:14px;font-weight:600;letter-spacing:0;gap:6px;line-height:1.25}
+.en-act-call{background:var(--accent-pale);color:var(--pri-deep);border:1.5px solid var(--accent-line-2)}
+.en-act-kakao{background:#FFFFFF;color:#111827;border:1px solid var(--line)}
+.en-act-map{background:#FFFFFF;color:var(--pri);border:1px solid var(--line)}
+@media (max-width:400px){
+  .hd-right{gap:4px}
+  .en-btn{padding:6px 8px;font-size:10.5px}
+}
+@media (max-width:355px){
+  .en-btn{padding:6px 8px}
+  .en-txt{display:none}
+}
 </style>
 </head>
 <body>
@@ -558,7 +602,10 @@ section[id]{scroll-margin-top:64px}
         <span class="sb">선불폰 · 선불유심 개통</span>
       </span>
     </a>
-    <a class="hd-tel" href="tel:01029541685"><span style="display:inline-flex;margin-right:1px"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-6-6 19.6 19.6 0 0 1-3-8.6A2 2 0 0 1 3.9 1.8h2.6a2 2 0 0 1 2 1.7c.1.9.3 1.7.6 2.5a2 2 0 0 1-.5 2.1L7.5 9.2a15.8 15.8 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.6.5 2.5.6a2 2 0 0 1 1.7 2z"/></svg></span>전화 상담</a>
+    <div class="hd-right">
+      <button type="button" class="en-btn" id="openEnglish" aria-haspopup="dialog" aria-controls="english">🌐 <span class="en-txt">English</span></button>
+      <a class="hd-tel" href="tel:01029541685"><span style="display:inline-flex;margin-right:1px"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-6-6 19.6 19.6 0 0 1-3-8.6A2 2 0 0 1 3.9 1.8h2.6a2 2 0 0 1 2 1.7c.1.9.3 1.7.6 2.5a2 2 0 0 1-.5 2.1L7.5 9.2a15.8 15.8 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.6.5 2.5.6a2 2 0 0 1 1.7 2z"/></svg></span>전화 상담</a>
+    </div>
   </div>
 </header>
 
@@ -1024,6 +1071,28 @@ section[id]{scroll-margin-top:64px}
   </div>
 </div>
 
+<!-- ================= English 안내 모달 ================= -->
+<div class="ov" id="english" role="dialog" aria-modal="true" aria-labelledby="englishT">
+  <div class="mod en-mod">
+    <div class="en-head">
+      <h3 id="englishT">Prepaid Phone &amp; SIM · Suwon Yeongtong</h3>
+      <button type="button" class="en-close" data-close="english" aria-label="Close">×</button>
+    </div>
+    <p class="mp">Ntelecom Moongi (KT · LG U+ · SKT)</p>
+    <ul class="en-info">
+      <li><b>Same-day prepaid SIM &amp; phone activation</b> (no credit check, no contract).</li>
+      <li><b>Foreigners &amp; Students:</b> Passport or ARC accepted. <b>In-store visit is required</b> for foreigner activation.</li>
+      <li><b>Hours:</b> Mon–Fri 09:30–19:00 (Sat, Sun &amp; Holidays: by appointment). Please call before visiting.</li>
+      <li><b>Address:</b> 5F #530, Renaissance City Plaza, 30 Bandal-ro 7beon-gil, Yeongtong-gu, Suwon (near Yeongtong Stn / Kyung Hee Univ.).</li>
+    </ul>
+    <div class="en-acts">
+      <a class="btn en-act-call" href="tel:01029541685">📞 Call (010-2954-1685)</a>
+      <a class="btn en-act-kakao" href="https://pf.kakao.com/_xccFes/chat">💬 KakaoTalk</a>
+      <a class="btn en-act-map" href="https://maps.google.com/?q=수원선불폰+앤텔레콤" target="_blank" rel="noopener">📍 Google Maps</a>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1205,6 +1274,9 @@ section[id]{scroll-margin-top:64px}
 
   var nk = document.getElementById('openNakseo');
   if (nk) { nk.addEventListener('click', function () { openOv('nakseo'); }); }
+
+  var en = document.getElementById('openEnglish');
+  if (en) { en.addEventListener('click', function () { openOv('english'); }); }
 })();
 </script>
 </body>
